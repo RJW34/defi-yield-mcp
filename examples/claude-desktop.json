@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "defi-yield": {
+      "command": "python",
+      "args": ["-m", "defi_yield_mcp"]
+    }
+  }
+}
+

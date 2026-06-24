@@ -1,0 +1,14 @@
+{
+  "name": "defi-yield-mcp",
+  "category": "read-only-market-intelligence",
+  "dataSources": ["DefiLlama public APIs"],
+  "sideEffects": "none",
+  "credentialRequirement": "none",
+  "executionBoundary": "no wallet, transaction, swap, signing, custody, or trading automation",
+  "schemaMonitoring": {
+    "defaultMode": "mocked-offline",
+    "liveNetworkPolicy": "owner-gated/manual-only",
+    "ciPolicy": "mocked fixtures only; no live network calls"
+  }
+}
+
